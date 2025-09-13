@@ -1,0 +1,38 @@
+#newId {
+    color: red;
+}
+
+.newClass {
+    color: green;
+}
+
+.para {
+    font-size: 4rem;
+    /* font-weight: bolder; */
+    font-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: end;
+    text-decoration: underline red;
+
+}
+
+.para {
+    background-color: aquamarine;
+
+}
+
+
+.Box {
+    background-color: brown;
+    width: 200px;
+    height: 200px;
+    border: 10px solid green;
+    border-width: 20px;
+    border-color: blue;
+    border-style: solid;
+    margin-left: 20px;
+    padding: 20px 30px 40px 50px;
+    box-shadow: 50px 0px 10px #0866FF;
+    border-radius: 20px;
+
+}
